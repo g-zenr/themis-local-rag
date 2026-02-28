@@ -46,3 +46,5 @@ app.*.map.json
 
 # Local bundled LLM binaries (too large for normal git hosting)
 assets/models/*.gguf
+config.bat
+node_modules
